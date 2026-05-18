@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2Z DSA Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-left">
+                <h1 class="logo">A2Z <span>DSA</span></h1>
+                <nav class="main-nav">
+                    <a href="index.html" class="nav-link active">Tracker</a>
+                    <a href="pattern_studio.html" class="nav-link" style="display: flex; align-items: center; gap: 6px;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                        Pattern Studio
+                    </a>
+                </nav>
+            </div>
+            <div class="progress-container">
+                <span id="overall-progress-text">0 / 0 Solved</span>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="overall-progress-bar"></div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="main-content">
+            <div class="accordion-container" id="main-accordion">
+                <!-- Modules injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
